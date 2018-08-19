@@ -1,7 +1,8 @@
 * Install local development environment
     * Why? So you can work destructively, and make changes and updates with confidence
     * Recommended: [Local by Flywheel](https://local.getflywheel.com/)	
-* Install [Composer](https://getcomposer.org/)	
+* Install [Composer](https://getcomposer.org/)
+    * `curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer`	
 * Install [node](https://nodejs.org/en/download/)	
 * Install [yarn](https://yarnpkg.com/en/)
 * Install [git](https://git-scm.com/)

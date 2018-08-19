@@ -24,3 +24,4 @@
 References:
 * https://local.getflywheel.com/community/t/add-npm-yarn-and-git-tools/2254
 * http://local.getflywheel.com/community/t/permissions-for-composer-installs/2253
+* http://local.getflywheel.com/community/t/windows-help-im-getting-a-bios-error-about-vt-x-amd-v-during-installation/426

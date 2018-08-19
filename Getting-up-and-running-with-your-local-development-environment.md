@@ -7,6 +7,8 @@
     * `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer`	
 * Install [node](https://nodejs.org/en/download/)	
 * Install [yarn](https://yarnpkg.com/en/)
+    * If you are getting the error message "Package 'yarn' has no installation candidate", try the following code: 
+       npm install yarn -g
 * Install [git](https://git-scm.com/)
 * Create [Github](https://github.com/) account	
 * Install git client

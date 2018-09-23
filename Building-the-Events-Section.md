@@ -1,6 +1,6 @@
 ## Instructions
 * In your Local by Flywheel local development site, install The Events Calendar and Event Tickets 
-* Fork the [wpgwinnett-theme repo](https://github.com/wpgwinnett/wpgwinnett-theme) and clone your fork to your local dev site's theme directory. Read more about our theme [here]().
+* Fork the [wpgwinnett-theme repo](https://github.com/wpgwinnett/wpgwinnett-theme) and clone your fork to your local dev site's theme directory. Read more about our theme [here](https://github.com/wpgwinnett/planning/wiki/Building-Our-Theme).
 * Create templates for the following pages (see [wireframe](https://github.com/wpgwinnett/planning/issues/24)):
     * Events home page
     * Event category page

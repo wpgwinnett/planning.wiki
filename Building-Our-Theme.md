@@ -16,6 +16,7 @@ _Starter themes are *not* to be used as parent themes, they’re to be used to c
 ## CSS Layout System <sup>[#11](https://github.com/wpgwinnett/planning/issues/11)</sup>
 We're using CSS Grid and Flexbox. Here are a few good resources for learning:
 
+* [video] https://www.youtube.com/watch?v=DCZdCKjnBCs
 * [text] https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout
 * [text/video/hands-on] https://gridbyexample.com/what/
 * [text/video/hands-on] https://mozilladevelopers.github.io/playground/css-grid

@@ -14,13 +14,18 @@ _**What is a starter theme?**_
 _Starter themes are *not* to be used as parent themes, they’re to be used to create your own parent theme. They're used for stuff that repeats with every theme you build, like the template structure and certain functionality. [Here's an article](http://justintadlock.com/archives/2010/08/16/frameworks-parent-child-and-grandchild-themes) on the difference between a framework/starter theme and parent and child themes like Genesis._
 	
 ## CSS Layout System <sup>[#11](https://github.com/wpgwinnett/planning/issues/11)</sup>
-We're using CSS Grid and Flexbox. Here are a few good resources for learning:
+We're using CSS Grid and Flexbox. Here are some good resources for learning, in different formats depending on how you learn best:
 
 * [video] https://www.youtube.com/watch?v=DCZdCKjnBCs
+* [course] https://cssgrid.io/
+* [video/hands-on] https://scrimba.com/g/gR8PTE
 * [text] https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout
 * [text/video/hands-on] https://gridbyexample.com/what/
 * [text/video/hands-on] https://mozilladevelopers.github.io/playground/css-grid
 * [hands-on] https://cssgridgarden.com/
+* [course] https://thecssworkshop.com/
+* [video/hands-on] https://scrimba.com/g/gflexbox
+* [course] https://flexbox.io/
 * [hands-on] https://flexboxfroggy.com/
 * [hands-on] http://www.flexboxdefense.com/
 
